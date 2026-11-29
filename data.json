@@ -1,7 +1,7 @@
 {
   "source": "MIR4 Official Community",
   "source_url": "https://forum.mir4global.com",
-  "updated_at_utc": "2026-11-29T08:46:12.567170+00:00",
+  "updated_at_utc": "2026-11-29T17:50:09.365270+00:00",
   "status": "ok",
   "servers": [
     {
@@ -1386,30 +1386,54 @@
     "power": [
       {
         "rank": 1,
-        "character": "名人堂龙哥",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 1030226
+        "character": "名人堂Zuzukinho",
+        "server": "ASIA042",
+        "region": "ASIA",
+        "clan": "メ ARCANA",
+        "power": 1052949
       },
       {
         "rank": 2,
+        "character": "QQⓆQQ",
+        "server": "SA022",
+        "region": "SA",
+        "clan": "救世主丨瓦坎达 ②",
+        "power": 1052204
+      },
+      {
+        "rank": 3,
         "character": "江南茶艺",
         "server": "SA032",
         "region": "SA",
         "clan": "救世主Savior",
-        "power": 1020119
+        "power": 1047258
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "character": "名人堂龙哥",
+        "server": "SA023",
+        "region": "SA",
+        "clan": "SalaCrypto义",
+        "power": 1030606
+      },
+      {
+        "rank": 5,
+        "character": "法神天尊tz",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 1028943
+      },
+      {
+        "rank": 6,
         "character": "Dazed novice",
         "server": "SA023",
         "region": "SA",
         "clan": "SalaCrypto义",
-        "power": 1000424
+        "power": 1002909
       },
       {
-        "rank": 4,
+        "rank": 7,
         "character": "Versacez",
         "server": "SA021",
         "region": "SA",
@@ -1417,36 +1441,12 @@
         "power": 995548
       },
       {
-        "rank": 5,
-        "character": "名人堂Zuzukinho",
-        "server": "ASIA042",
-        "region": "ASIA",
-        "clan": "メ ARCANA",
-        "power": 954280
-      },
-      {
-        "rank": 6,
-        "character": "77 THOR 77",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 930143
-      },
-      {
-        "rank": 7,
-        "character": "wcundеad",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "救世主丨DHM黑龙",
-        "power": 929384
-      },
-      {
         "rank": 8,
-        "character": "First 彡",
-        "server": "SA021",
+        "character": "名人堂 BroLongS",
+        "server": "SA023",
         "region": "SA",
-        "clan": "77 Team l",
-        "power": 929177
+        "clan": "SalaCrypto义",
+        "power": 959892
       },
       {
         "rank": 9,
@@ -1454,71 +1454,71 @@
         "server": "ASIA311",
         "region": "ASIA",
         "clan": "征戰九州之南橫公路",
-        "power": 918529
+        "power": 954967
       },
       {
         "rank": 10,
-        "character": "法神天尊tz",
+        "character": "First 彡",
         "server": "SA021",
         "region": "SA",
         "clan": "77 Team l",
-        "power": 913168
+        "power": 952889
       },
       {
         "rank": 11,
+        "character": "77 THOR 77",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 951824
+      },
+      {
+        "rank": 12,
+        "character": "御・风行",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 946722
+      },
+      {
+        "rank": 13,
+        "character": "Dan4dinh4",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 933071
+      },
+      {
+        "rank": 14,
+        "character": "名人堂 BroLong",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 924916
+      },
+      {
+        "rank": 15,
         "character": "Dorãemon",
         "server": "INMENA021",
         "region": "INMENA",
         "clan": "纪 检 委 ①",
-        "power": 907747
+        "power": 924906
       },
       {
-        "rank": 12,
+        "rank": 16,
         "character": "BloodTTSoraヅ",
         "server": "SA031",
         "region": "SA",
         "clan": "救世主 KAIXAS",
-        "power": 906251
-      },
-      {
-        "rank": 13,
-        "character": "BOB ツ",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 901078
-      },
-      {
-        "rank": 14,
-        "character": "FaRmJuNg・Cc",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 900228
-      },
-      {
-        "rank": 15,
-        "character": "千杯不醉的nini",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 896385
-      },
-      {
-        "rank": 16,
-        "character": "國王 Rebenta 彡",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 877344
+        "power": 907297
       },
       {
         "rank": 17,
-        "character": "St・SeiyA",
-        "server": "SA023",
+        "character": "天道・Savior",
+        "server": "SA032",
         "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 876691
+        "clan": "救世主Savior",
+        "power": 905836
       },
       {
         "rank": 18,
@@ -1526,23 +1526,23 @@
         "server": "SA023",
         "region": "SA",
         "clan": "SalaCrypto义",
-        "power": 872757
+        "power": 905339
       },
       {
         "rank": 19,
-        "character": "77 Skull",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 869422
-      },
-      {
-        "rank": 20,
-        "character": "・ⒷZ・Purjur",
+        "character": "BOB ツ",
         "server": "SA021",
         "region": "SA",
         "clan": "77 Team l",
-        "power": 868138
+        "power": 901078
+      },
+      {
+        "rank": 20,
+        "character": "FaRmJuNg・Cc",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 899328
       },
       {
         "rank": 21,
@@ -1550,31 +1550,31 @@
         "server": "ASIA342",
         "region": "ASIA",
         "clan": "名人堂・Moltres",
-        "power": 867665
+        "power": 899157
       },
       {
         "rank": 22,
-        "character": "浪人 丶G gadot",
-        "server": "ASIA092",
-        "region": "ASIA",
-        "clan": "征戰九州之傳奇霸业①",
-        "power": 862314
+        "character": "千杯不醉的nini",
+        "server": "SA023",
+        "region": "SA",
+        "clan": "SalaCrypto义",
+        "power": 896385
       },
       {
         "rank": 23,
-        "character": "Minecraftop",
-        "server": "ASIA312",
-        "region": "ASIA",
-        "clan": "China朱雀阁",
-        "power": 861633
+        "character": "・ⒷZ・Purjur",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 895934
       },
       {
         "rank": 24,
-        "character": "メBabaYagaツ",
-        "server": "ASIA021",
+        "character": "Minecraftop",
+        "server": "ASIA312",
         "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 855977
+        "clan": "名人堂 Yamazaki",
+        "power": 890201
       },
       {
         "rank": 25,
@@ -1582,10 +1582,106 @@
         "server": "SA023",
         "region": "SA",
         "clan": "SalaCrypto义",
-        "power": 855751
+        "power": 885535
       },
       {
         "rank": 26,
+        "character": "ⓉⓍⓌ",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 884994
+      },
+      {
+        "rank": 27,
+        "character": "WVVVVVVW",
+        "server": "ASIA311",
+        "region": "ASIA",
+        "clan": "春夏秋冬国际会所",
+        "power": 884531
+      },
+      {
+        "rank": 28,
+        "character": "國王 Rebenta 彡",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 877344
+      },
+      {
+        "rank": 29,
+        "character": "77 Skull",
+        "server": "SA023",
+        "region": "SA",
+        "clan": "SalaCrypto义",
+        "power": 870039
+      },
+      {
+        "rank": 30,
+        "character": "风DarkメWizard",
+        "server": "SA031",
+        "region": "SA",
+        "clan": "救世主 KAIXAS",
+        "power": 868908
+      },
+      {
+        "rank": 31,
+        "character": "Гермaникa",
+        "server": "EU012",
+        "region": "EU",
+        "clan": "Orion Fenix",
+        "power": 863337
+      },
+      {
+        "rank": 32,
+        "character": "浪人 丶G gadot",
+        "server": "ASIA092",
+        "region": "ASIA",
+        "clan": "征戰九州之傳奇霸业①",
+        "power": 862294
+      },
+      {
+        "rank": 33,
+        "character": "wcundеad",
+        "server": "SA042",
+        "region": "SA",
+        "clan": "救世主丨QQQ",
+        "power": 857209
+      },
+      {
+        "rank": 34,
+        "character": "メBabaYagaツ",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 856777
+      },
+      {
+        "rank": 35,
+        "character": "TioBattle ツ",
+        "server": "SA031",
+        "region": "SA",
+        "clan": "120NKAIXAS",
+        "power": 856365
+      },
+      {
+        "rank": 36,
+        "character": "St・SeiyA",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior①",
+        "power": 856243
+      },
+      {
+        "rank": 37,
+        "character": "VKNGS丨Sprrw",
+        "server": "ASIA053",
+        "region": "ASIA",
+        "clan": "VKNGS・PRIIDE",
+        "power": 854212
+      },
+      {
+        "rank": 38,
         "character": "iSE7EN シ",
         "server": "SA031",
         "region": "SA",
@@ -1593,135 +1689,183 @@
         "power": 852323
       },
       {
-        "rank": 27,
+        "rank": 39,
         "character": "し・Mirishi",
-        "server": "SA023",
+        "server": "SA032",
         "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 852048
+        "clan": "救世主Savior①",
+        "power": 852080
       },
       {
-        "rank": 28,
+        "rank": 40,
         "character": "St・mєjєrє",
-        "server": "SA023",
+        "server": "SA032",
         "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 849259
+        "clan": "救世主Savior①",
+        "power": 849406
       },
       {
-        "rank": 29,
-        "character": "St・CeciliA",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 848481
-      },
-      {
-        "rank": 30,
+        "rank": 41,
         "character": "力量Wolf",
         "server": "SA021",
         "region": "SA",
         "clan": "救世主丨DHM黑龙",
-        "power": 847436
+        "power": 848837
       },
       {
-        "rank": 31,
-        "character": "CalverineOld",
+        "rank": 42,
+        "character": "St・CeciliA",
         "server": "SA032",
         "region": "SA",
-        "clan": "救世主Savior",
-        "power": 846293
+        "clan": "救世主Savior①",
+        "power": 848563
       },
       {
-        "rank": 32,
-        "character": "VKNGS丨Sprrw",
-        "server": "ASIA053",
-        "region": "ASIA",
-        "clan": "VKNGS・PRIIDE",
-        "power": 840337
-      },
-      {
-        "rank": 33,
-        "character": "Гермaникa",
-        "server": "EU012",
-        "region": "EU",
-        "clan": "Orion Fenix",
-        "power": 834687
-      },
-      {
-        "rank": 34,
-        "character": "名人堂 BroLong",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 832172
-      },
-      {
-        "rank": 35,
-        "character": "风花雪雨",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "救世主丨天下",
-        "power": 824416
-      },
-      {
-        "rank": 36,
+        "rank": 43,
         "character": "BossMafs",
         "server": "ASIA031",
         "region": "ASIA",
         "clan": "名人堂 丶Hannya",
-        "power": 824293
+        "power": 842453
       },
       {
-        "rank": 37,
-        "character": "タケヒロ",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 819755
-      },
-      {
-        "rank": 38,
-        "character": "名人堂 BroLongS",
-        "server": "SA023",
+        "rank": 44,
+        "character": "St・Garfil Ⓖ",
+        "server": "SA032",
         "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 814439
+        "clan": "救世主Savior",
+        "power": 839821
       },
       {
-        "rank": 39,
+        "rank": 45,
+        "character": "지 니",
+        "server": "ASIA342",
+        "region": "ASIA",
+        "clan": "名人堂・Moltres",
+        "power": 836675
+      },
+      {
+        "rank": 46,
+        "character": "77・MINUS・8",
+        "server": "EU024",
+        "region": "EU",
+        "clan": "CryBerna ҉",
+        "power": 835443
+      },
+      {
+        "rank": 47,
+        "character": "一刀剩两蛋",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 833773
+      },
+      {
+        "rank": 48,
+        "character": "・Gánnicus・メ",
+        "server": "EU022",
+        "region": "EU",
+        "clan": "GearsofWar 乂",
+        "power": 827415
+      },
+      {
+        "rank": 49,
+        "character": "SATE シ",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 827116
+      },
+      {
+        "rank": 50,
         "character": "彡・Ngáo ・彡",
         "server": "SA023",
         "region": "SA",
         "clan": "SalaCrypto义",
-        "power": 813244
+        "power": 824712
       },
       {
-        "rank": 40,
-        "character": "Senpai ALT14",
-        "server": "ASIA342",
+        "rank": 51,
+        "character": "风花雪雨",
+        "server": "ASIA021",
         "region": "ASIA",
-        "clan": "Dracaryzs",
-        "power": 812797
+        "clan": "救世主丨天下",
+        "power": 824332
       },
       {
-        "rank": 41,
-        "character": "QQⓆQQ",
-        "server": "SA022",
+        "rank": 52,
+        "character": "qman",
+        "server": "ASIA063",
+        "region": "ASIA",
+        "clan": "名人堂丶INFA",
+        "power": 822101
+      },
+      {
+        "rank": 53,
+        "character": "ⓒancerⒸeяo",
+        "server": "ASIA311",
+        "region": "ASIA",
+        "clan": "征戰九州之南橫公路",
+        "power": 821959
+      },
+      {
+        "rank": 54,
+        "character": "D i t t o",
+        "server": "ASIA042",
+        "region": "ASIA",
+        "clan": "メ ARCANA",
+        "power": 821229
+      },
+      {
+        "rank": 55,
+        "character": "CalverineOld",
+        "server": "SA032",
         "region": "SA",
-        "clan": "救世主丨瓦坎达 ②",
-        "power": 812772
+        "clan": "救世主Savior",
+        "power": 820648
       },
       {
-        "rank": 42,
+        "rank": 56,
+        "character": "James丶G",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 820608
+      },
+      {
+        "rank": 57,
+        "character": "タケヒロ",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 819155
+      },
+      {
+        "rank": 58,
+        "character": "T0N乙era ツ",
+        "server": "SA023",
+        "region": "SA",
+        "clan": "SalaCrypto义",
+        "power": 818818
+      },
+      {
+        "rank": 59,
+        "character": "MACUMBEIRA シ",
+        "server": "SA031",
+        "region": "SA",
+        "clan": "120NKAIXAS",
+        "power": 817529
+      },
+      {
+        "rank": 60,
         "character": "TOXlC シ",
         "server": "EU021",
         "region": "EU",
         "clan": "GearsofWar⑦⑨",
-        "power": 812397
+        "power": 812794
       },
       {
-        "rank": 43,
+        "rank": 61,
         "character": "・メ Xibaba メ・",
         "server": "SA021",
         "region": "SA",
@@ -1729,95 +1873,79 @@
         "power": 811712
       },
       {
-        "rank": 44,
-        "character": "77・MINUS・8",
-        "server": "EU024",
-        "region": "EU",
-        "clan": "CryBerna ҉",
-        "power": 810385
-      },
-      {
-        "rank": 45,
-        "character": "qman",
-        "server": "ASIA053",
+        "rank": 62,
+        "character": "八旗 神话",
+        "server": "ASIA042",
         "region": "ASIA",
-        "clan": "China名人堂",
-        "power": 806014
+        "clan": "충성 SemperFi",
+        "power": 804646
       },
       {
-        "rank": 46,
+        "rank": 63,
         "character": "奶茶丶Lucas",
         "server": "ASIA021",
         "region": "ASIA",
         "clan": "小猫丨风暴",
-        "power": 805078
+        "power": 804208
       },
       {
-        "rank": 47,
-        "character": "지 니",
-        "server": "ASIA342",
+        "rank": 64,
+        "character": "丶MamaMo ッ",
+        "server": "ASIA053",
         "region": "ASIA",
-        "clan": "名人堂・Moltres",
-        "power": 804947
+        "clan": "China名人殿",
+        "power": 803637
       },
       {
-        "rank": 48,
+        "rank": 65,
+        "character": "Skadyメ",
+        "server": "SA023",
+        "region": "SA",
+        "clan": "SalaCrypto义",
+        "power": 803382
+      },
+      {
+        "rank": 66,
         "character": "QQⓌQQ",
         "server": "SA042",
         "region": "SA",
         "clan": "救世主丨QQQ",
-        "power": 802873
+        "power": 802878
       },
       {
-        "rank": 49,
+        "rank": 67,
         "character": "LOL Qwarrior",
         "server": "SA021",
         "region": "SA",
         "clan": "77 Team l",
-        "power": 802360
+        "power": 802626
       },
       {
-        "rank": 50,
+        "rank": 68,
+        "character": "Prato云天河",
+        "server": "ASIA062",
+        "region": "ASIA",
+        "clan": "名人堂澄海国",
+        "power": 802234
+      },
+      {
+        "rank": 69,
         "character": "寒江独钓PH",
         "server": "ASIA031",
         "region": "ASIA",
         "clan": "名人堂 丶Hannya",
-        "power": 801324
+        "power": 802069
       },
       {
-        "rank": 51,
-        "character": "Shouwei メ",
-        "server": "SA023",
+        "rank": 70,
+        "character": "ÐяuuMaa乙 ツ",
+        "server": "SA013",
         "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 801007
+        "clan": "77 Teäm III",
+        "power": 793577
       },
       {
-        "rank": 52,
-        "character": "D i t t o",
-        "server": "ASIA042",
-        "region": "ASIA",
-        "clan": "メ ARCANA",
-        "power": 798688
-      },
-      {
-        "rank": 53,
-        "character": "刃丨666",
-        "server": "ASIA042",
-        "region": "ASIA",
-        "clan": "メ ARCANA",
-        "power": 798472
-      },
-      {
-        "rank": 54,
-        "character": "ⓒancerⒸeяo",
-        "server": "ASIA311",
-        "region": "ASIA",
-        "clan": "征戰九州之南橫公路",
-        "power": 797276
-      },
-      {
-        "rank": 55,
+        "rank": 71,
         "character": "アル・ラヒム",
         "server": "ASIA311",
         "region": "ASIA",
@@ -1825,364 +1953,236 @@
         "power": 791822
       },
       {
-        "rank": 56,
+        "rank": 72,
+        "character": "XUXIANXUXIAN",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 790163
+      },
+      {
+        "rank": 73,
         "character": "BiscetteSメ",
         "server": "EU021",
         "region": "EU",
         "clan": "华夏GoldenCrow",
-        "power": 789746
+        "power": 790007
       },
       {
-        "rank": 57,
+        "rank": 74,
         "character": "RAT丶FLUK",
         "server": "SA031",
         "region": "SA",
         "clan": "dr34m",
-        "power": 788696
+        "power": 789302
       },
       {
-        "rank": 58,
-        "character": "天道・Savior",
-        "server": "SA032",
+        "rank": 75,
+        "character": "SC丶MeganFoX",
+        "server": "SA013",
         "region": "SA",
-        "clan": "救世主Savior",
-        "power": 787271
+        "clan": "77 Teäm I",
+        "power": 785559
       },
       {
-        "rank": 59,
-        "character": "风DarkメWizard",
-        "server": "SA031",
-        "region": "SA",
-        "clan": "救世主 KAIXAS",
-        "power": 786237
-      },
-      {
-        "rank": 60,
-        "character": "八旗 神话",
-        "server": "ASIA042",
-        "region": "ASIA",
-        "clan": "刃・ TulisaN 乂",
-        "power": 785849
-      },
-      {
-        "rank": 61,
+        "rank": 76,
         "character": "zinedrei",
         "server": "ASIA021",
         "region": "ASIA",
         "clan": "小猫丨风暴",
-        "power": 785690
+        "power": 785090
       },
       {
-        "rank": 62,
+        "rank": 77,
         "character": "Jhon Hide シ",
         "server": "EU021",
         "region": "EU",
         "clan": "GearsofWar⑦⑨",
-        "power": 784287
+        "power": 785050
       },
       {
-        "rank": 63,
-        "character": "Skadyメ",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 783036
-      },
-      {
-        "rank": 64,
+        "rank": 78,
         "character": "丨琅琊丨바비",
         "server": "NA014",
         "region": "NA",
         "clan": "名人殿 AzAr",
-        "power": 781738
+        "power": 783846
       },
       {
-        "rank": 65,
-        "character": "ⓉⓍⓌ",
-        "server": "SA021",
+        "rank": 79,
+        "character": "仒 Savﾑge ҂",
+        "server": "EU024",
+        "region": "EU",
+        "clan": "CryBerna ҉",
+        "power": 779670
+      },
+      {
+        "rank": 80,
+        "character": "FW Dopamina",
+        "server": "SA022",
         "region": "SA",
-        "clan": "77 Team l",
-        "power": 780517
+        "clan": "救世主丨瓦坎达 ②",
+        "power": 777728
       },
       {
-        "rank": 66,
+        "rank": 81,
         "character": "隐・Savior",
         "server": "ASIA311",
         "region": "ASIA",
         "clan": "春夏秋冬国际会所",
-        "power": 777635
+        "power": 777409
       },
       {
-        "rank": 67,
-        "character": "WVVVVVVW",
-        "server": "ASIA311",
-        "region": "ASIA",
-        "clan": "春夏秋冬国际会所",
-        "power": 777137
-      },
-      {
-        "rank": 68,
-        "character": "丶MamaMo ッ",
-        "server": "ASIA053",
-        "region": "ASIA",
-        "clan": "China名人殿",
-        "power": 776823
-      },
-      {
-        "rank": 69,
-        "character": "Prato云天河",
-        "server": "ASIA062",
-        "region": "ASIA",
-        "clan": "名人堂澄海国",
-        "power": 776067
-      },
-      {
-        "rank": 70,
+        "rank": 82,
         "character": "Crazzy狂",
         "server": "EU024",
         "region": "EU",
         "clan": "CryBerna ҉",
-        "power": 775982
+        "power": 777097
       },
       {
-        "rank": 71,
-        "character": "Suspeito ツ",
-        "server": "ASIA053",
-        "region": "ASIA",
-        "clan": "China名人堂",
-        "power": 775463
+        "rank": 83,
+        "character": "孟晓溪",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 777071
       },
       {
-        "rank": 72,
+        "rank": 84,
         "character": "SalconPus",
         "server": "SA031",
         "region": "SA",
         "clan": "120NKAIXAS",
-        "power": 774909
-      },
-      {
-        "rank": 73,
-        "character": "乂Malakhai",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 771771
-      },
-      {
-        "rank": 74,
-        "character": "Blue Mag",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "DHM 亗 白龙 ②",
-        "power": 770879
-      },
-      {
-        "rank": 75,
-        "character": "Dubola",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 770752
-      },
-      {
-        "rank": 76,
-        "character": "BadMan001",
-        "server": "ASIA034",
-        "region": "ASIA",
-        "clan": "ⓉⓂKoreaDölls",
-        "power": 769913
-      },
-      {
-        "rank": 77,
-        "character": "TioBattle ツ",
-        "server": "SA031",
-        "region": "SA",
-        "clan": "120NKAIXAS",
-        "power": 768183
-      },
-      {
-        "rank": 78,
-        "character": "KєT",
-        "server": "ASIA313",
-        "region": "ASIA",
-        "clan": "名人堂 ⓒancerus",
-        "power": 768153
-      },
-      {
-        "rank": 79,
-        "character": "般若丶Zafhirє ヅ",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 768114
-      },
-      {
-        "rank": 80,
-        "character": "慕容欢",
-        "server": "ASIA033",
-        "region": "ASIA",
-        "clan": "逍遥丨刃",
-        "power": 766600
-      },
-      {
-        "rank": 81,
-        "character": "Delinquentツ",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 766498
-      },
-      {
-        "rank": 82,
-        "character": "公主 Rose彡",
-        "server": "NA011",
-        "region": "NA",
-        "clan": "Mars 彡",
-        "power": 766417
-      },
-      {
-        "rank": 83,
-        "character": "DARK EXPIRRO",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 765674
-      },
-      {
-        "rank": 84,
-        "character": "SATE シ",
-        "server": "SA032",
-        "region": "SA",
-        "clan": "救世主Savior",
-        "power": 762809
+        "power": 776368
       },
       {
         "rank": 85,
-        "character": "James丶G",
-        "server": "SA032",
-        "region": "SA",
-        "clan": "救世主Savior",
-        "power": 762614
-      },
-      {
-        "rank": 86,
-        "character": "신 비 ツ",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 762567
-      },
-      {
-        "rank": 87,
-        "character": "Pand0ra ヅ",
-        "server": "SA021",
-        "region": "SA",
-        "clan": "77 Team l",
-        "power": 760325
-      },
-      {
-        "rank": 88,
-        "character": "Dragonべnsnm",
-        "server": "ASIA311",
-        "region": "ASIA",
-        "clan": "征戰九州之南橫公路",
-        "power": 759471
-      },
-      {
-        "rank": 89,
-        "character": "MACUMBEIRA シ",
-        "server": "SA031",
-        "region": "SA",
-        "clan": "120NKAIXAS",
-        "power": 759271
-      },
-      {
-        "rank": 90,
-        "character": "B u n n y゜",
-        "server": "ASIA021",
-        "region": "ASIA",
-        "clan": "小猫丨风暴",
-        "power": 759085
-      },
-      {
-        "rank": 91,
-        "character": "BadSkull ツ",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "SalaCrypto义",
-        "power": 756607
-      },
-      {
-        "rank": 92,
-        "character": "Mоtioп",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 754576
-      },
-      {
-        "rank": 93,
-        "character": "可憐Darkberryッ",
-        "server": "SA031",
-        "region": "SA",
-        "clan": "dr34m",
-        "power": 754546
-      },
-      {
-        "rank": 94,
-        "character": "武士 丶Siege",
-        "server": "ASIA032",
-        "region": "ASIA",
-        "clan": "Red丶Zone",
-        "power": 754346
-      },
-      {
-        "rank": 95,
-        "character": "FW Anestesia",
-        "server": "SA022",
-        "region": "SA",
-        "clan": "救世主丨瓦坎达 ②",
-        "power": 752815
-      },
-      {
-        "rank": 96,
-        "character": "御・风行",
-        "server": "SA032",
-        "region": "SA",
-        "clan": "救世主Savior",
-        "power": 751943
-      },
-      {
-        "rank": 97,
-        "character": "777Pablo",
-        "server": "ASIA063",
-        "region": "ASIA",
-        "clan": "名人堂丶INFA",
-        "power": 751121
-      },
-      {
-        "rank": 98,
         "character": "Kiӥdraze",
         "server": "INMENA011",
         "region": "INMENA",
         "clan": "SalaCrypto河河",
-        "power": 750913
+        "power": 775344
+      },
+      {
+        "rank": 86,
+        "character": "Suspeito ツ",
+        "server": "ASIA053",
+        "region": "ASIA",
+        "clan": "China名人堂",
+        "power": 774883
+      },
+      {
+        "rank": 87,
+        "character": "Mоtioп",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior①",
+        "power": 774551
+      },
+      {
+        "rank": 88,
+        "character": "小鱼清晨",
+        "server": "ASIA053",
+        "region": "ASIA",
+        "clan": "China名人堂",
+        "power": 774399
+      },
+      {
+        "rank": 89,
+        "character": "Dubola",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 773292
+      },
+      {
+        "rank": 90,
+        "character": "I阿 盖 针 类 以I",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 772731
+      },
+      {
+        "rank": 91,
+        "character": "乂Malakhai",
+        "server": "SA021",
+        "region": "SA",
+        "clan": "77 Team l",
+        "power": 772268
+      },
+      {
+        "rank": 92,
+        "character": "刃丨666",
+        "server": "ASIA042",
+        "region": "ASIA",
+        "clan": "メ ARCANA",
+        "power": 771453
+      },
+      {
+        "rank": 93,
+        "character": "Du Na",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 771098
+      },
+      {
+        "rank": 94,
+        "character": "ーHälèstørmー",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 770679
+      },
+      {
+        "rank": 95,
+        "character": "般若丶Zafhirє ヅ",
+        "server": "ASIA021",
+        "region": "ASIA",
+        "clan": "小猫丨风暴",
+        "power": 770317
+      },
+      {
+        "rank": 96,
+        "character": "BadMan001",
+        "server": "ASIA034",
+        "region": "ASIA",
+        "clan": "ⓉⓂKoreaDölls",
+        "power": 770279
+      },
+      {
+        "rank": 97,
+        "character": "ッ Vhagar ッ",
+        "server": "EU032",
+        "region": "EU",
+        "clan": "GearsOfwarⓆⓉ",
+        "power": 769335
+      },
+      {
+        "rank": 98,
+        "character": "P你的小屁屁",
+        "server": "SA032",
+        "region": "SA",
+        "clan": "救世主Savior",
+        "power": 769145
       },
       {
         "rank": 99,
-        "character": "Clevelish",
-        "server": "SA023",
-        "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 749303
+        "character": "KєT",
+        "server": "ASIA313",
+        "region": "ASIA",
+        "clan": "名人堂 ⓒancerus",
+        "power": 767990
       },
       {
         "rank": 100,
-        "character": "し・7 Dreams 射",
-        "server": "SA023",
+        "character": "St・AthenA",
+        "server": "SA032",
         "region": "SA",
-        "clan": "救世主丨壮志 ①",
-        "power": 749232
+        "clan": "救世主Savior①",
+        "power": 767944
       }
     ],
     "classes": {
@@ -7780,603 +7780,603 @@
     "clans": [
       {
         "rank": 1,
-        "clan": "China朱雀阁",
-        "leader": "月芽山",
-        "power": 23239782
+        "clan": "救世主Savior",
+        "leader": "Uotc丶 ҉ 弱水҉",
+        "power": 27614118
       },
       {
         "rank": 2,
-        "clan": "名人堂 Yamazaki",
-        "leader": "天蝎se",
-        "power": 22084612
+        "clan": "BlackHawKs第八",
+        "leader": "主KonradCurze",
+        "power": 18857695
       },
       {
         "rank": 3,
-        "clan": "名人堂Hézi Hézi",
-        "leader": "柱єmilia",
-        "power": 18166001
+        "clan": "SC LPKcripto",
+        "leader": "么 GoD HarD 么",
+        "power": 18165912
       },
       {
         "rank": 4,
-        "clan": "名人堂LauxanhVN",
-        "leader": "Tringuitzi",
-        "power": 15225554
+        "clan": "IMPERIUM ッ",
+        "leader": "Easy Ⓖ",
+        "power": 17328937
       },
       {
         "rank": 5,
-        "clan": "XOXOツ",
-        "leader": "Owlcapone4",
-        "power": 14012774
+        "clan": "BlackHawKs八团",
+        "leader": "Kittyy ツ",
+        "power": 14949312
       },
       {
         "rank": 6,
-        "clan": "China 玄武门",
-        "leader": "ᆞMargauxᆞ",
-        "power": 13829572
+        "clan": "Miss BumBum",
+        "leader": "Miss Luiizy",
+        "power": 14020721
       },
       {
         "rank": 7,
-        "clan": "NoToMOBA",
-        "leader": "Malevola Ѩ",
-        "power": 13255249
+        "clan": "·KoB",
+        "leader": "Persefone97",
+        "power": 13379584
       },
       {
         "rank": 8,
-        "clan": "ABDヅ Mantra",
-        "leader": "Vinarow ruth",
-        "power": 13151362
+        "clan": "PistolãoGloc",
+        "leader": "Aloneeツ",
+        "power": 12410885
       },
       {
         "rank": 9,
-        "clan": "StrongPinas",
-        "leader": "妃子的眷恋",
-        "power": 12693107
+        "clan": "乂DelfoS乂",
+        "leader": "ShakitaX",
+        "power": 11637294
       },
       {
         "rank": 10,
-        "clan": "救世主APOSTLES",
-        "leader": "HITMANxTA",
-        "power": 12641150
+        "clan": "MIPL",
+        "leader": "Luminifero",
+        "power": 11192324
       },
       {
         "rank": 11,
-        "clan": "M o u s e",
-        "leader": "iTypical",
-        "power": 12510449
+        "clan": "SC 7DS NERDS",
+        "leader": "7DS Sthefany",
+        "power": 10945482
       },
       {
         "rank": 12,
-        "clan": "TESLA 义",
-        "leader": "rammyєonii",
-        "power": 11449001
+        "clan": "IMPERIUM 天",
+        "leader": "TN OLD BB",
+        "power": 10099881
       },
       {
         "rank": 13,
-        "clan": "ANNIKA",
-        "leader": "LionsHeartML",
-        "power": 11176129
+        "clan": "PRYMATAS",
+        "leader": "GoodStat3Trd",
+        "power": 10061327
       },
       {
         "rank": 14,
-        "clan": "名人堂Unholyメ",
-        "leader": "使徒 HITMAN",
-        "power": 11149539
+        "clan": "Otsutsuk¥",
+        "leader": "LagerthaRoux",
+        "power": 9986037
       },
       {
         "rank": 15,
-        "clan": "FalsettöYarn",
-        "leader": "shairainne",
-        "power": 11140212
+        "clan": "King Gang",
+        "leader": "CHAPOLìN",
+        "power": 9677411
       },
       {
         "rank": 16,
-        "clan": "Wyrmroost",
-        "leader": "EVIL TZUYUUU",
-        "power": 11117514
+        "clan": "Ap0sentad0s",
+        "leader": "Hae in 차해인",
+        "power": 9477358
       },
       {
         "rank": 17,
-        "clan": "МЕІЅТЕRЅ",
-        "leader": "DũngĐạiBàng",
-        "power": 10897523
+        "clan": "Silverponix",
+        "leader": "TheUnnamed",
+        "power": 9455344
       },
       {
         "rank": 18,
-        "clan": "超悦俱乐部",
-        "leader": "Arkonx",
-        "power": 10808413
+        "clan": "鳥Furious",
+        "leader": "DaBahiaOOFC",
+        "power": 9289349
       },
       {
         "rank": 19,
-        "clan": "312PQBA006",
-        "leader": "花与爱丽丝",
-        "power": 10760769
+        "clan": "GODS FARM",
+        "leader": "Zamelia",
+        "power": 9211265
       },
       {
         "rank": 20,
-        "clan": "kiritoan",
-        "leader": "free ph",
-        "power": 10690203
+        "clan": "XplastX",
+        "leader": "亗 ･亗 ･亗 ･",
+        "power": 8961190
       },
       {
         "rank": 21,
-        "clan": "ROYAL·SALUTE",
-        "leader": "Snowxghost",
-        "power": 10672848
+        "clan": "ІМѲЯТАІЅ",
+        "leader": "Lilith Hela",
+        "power": 8850907
       },
       {
         "rank": 22,
-        "clan": "xTcy",
-        "leader": "Kapeng乃arako",
-        "power": 10281585
+        "clan": "Ⓒⓐⓥⓐⓛⓔⓘⓡⓞⓢ",
+        "leader": "Gungnir゜",
+        "power": 8840391
       },
       {
         "rank": 23,
-        "clan": "ทะลุแก๊ส",
-        "leader": "โครตเเซ่บ",
-        "power": 10070861
+        "clan": "公 Cartoons 公",
+        "leader": "Mag132",
+        "power": 8559717
       },
       {
         "rank": 24,
-        "clan": "名人堂No Hesi",
-        "leader": "我是狗王",
-        "power": 9572106
+        "clan": "032KLHG008",
+        "leader": "Aurelion弩",
+        "power": 8474629
       },
       {
         "rank": 25,
-        "clan": "xcosmox",
-        "leader": "WAPPAPET",
-        "power": 9302674
+        "clan": "LegacyFantas",
+        "leader": "DaniKid",
+        "power": 8046928
       },
       {
         "rank": 26,
-        "clan": "Katipùnero ツ",
-        "leader": "2pickMeuP",
-        "power": 9118011
+        "clan": "Tadala Club",
+        "leader": "xPretona",
+        "power": 7959825
       },
       {
         "rank": 27,
-        "clan": "IMPERYOx",
-        "leader": "BaeSujiie",
-        "power": 9072617
+        "clan": "N3V3RDXWN",
+        "leader": "Ah0kAt3me",
+        "power": 7821570
       },
       {
         "rank": 28,
-        "clan": "名人堂・PSFam",
-        "leader": "zChâuNhi",
-        "power": 8469201
+        "clan": "032QDCD014",
+        "leader": "Mik2R",
+        "power": 7804747
       },
       {
         "rank": 29,
-        "clan": "ghdjhtcfgh",
-        "leader": "坐在公我坐在公",
-        "power": 8367134
+        "clan": "PETROBRAS",
+        "leader": "RedJustRed",
+        "power": 7766294
       },
       {
         "rank": 30,
-        "clan": "ツ゚ANARCHY",
-        "leader": "DOGGLYK",
-        "power": 8247475
+        "clan": "OUTLAWS 么",
+        "leader": "ASMIRT4",
+        "power": 7477499
       },
       {
         "rank": 31,
-        "clan": "China青龍殿",
-        "leader": "teräbyte",
-        "power": 8205178
+        "clan": "Heroic Age",
+        "leader": "NachaGuevara",
+        "power": 7286028
       },
       {
         "rank": 32,
-        "clan": "China朱雀閣",
-        "leader": "東風零壹",
-        "power": 8111956
+        "clan": "PACIFICOSPVE",
+        "leader": "Makemmauer4",
+        "power": 7160842
       },
       {
         "rank": 33,
-        "clan": "FalsettoYarn",
-        "leader": "China天空",
-        "power": 8063575
+        "clan": "llRUSHll",
+        "leader": "tygresa8818",
+        "power": 7113356
       },
       {
         "rank": 34,
-        "clan": "l WKND l",
-        "leader": "chíps メ",
-        "power": 7658697
+        "clan": "C3M",
+        "leader": "Metatrónn",
+        "power": 7070712
       },
       {
         "rank": 35,
-        "clan": "GinBulag8008",
-        "leader": "ข๐งขวัญ",
-        "power": 7614368
+        "clan": "Shadows77",
+        "leader": "tiny772",
+        "power": 7063559
       },
       {
         "rank": 36,
-        "clan": "NeutTr么Lizer",
-        "leader": "Anuhioni",
-        "power": 7552518
+        "clan": "032QDCD020",
+        "leader": "Da0bra",
+        "power": 6828357
       },
       {
         "rank": 37,
-        "clan": "Boxers",
-        "leader": "て の どの プ'",
-        "power": 7383427
+        "clan": "zzxcvbnmm",
+        "leader": "Zeeroo 亗",
+        "power": 6722393
       },
       {
         "rank": 38,
-        "clan": "TURO FAMILY",
-        "leader": "uuassa",
-        "power": 7196207
+        "clan": "2ZEN",
+        "leader": "ChrisCornell",
+        "power": 6687568
       },
       {
         "rank": 39,
-        "clan": "AS3 341 LHH",
-        "leader": "TwishaV2",
-        "power": 7157209
+        "clan": "3'14 Omega",
+        "leader": "chelzyy",
+        "power": 6670379
       },
       {
         "rank": 40,
-        "clan": "Montalban21",
-        "leader": "PinkNaia",
-        "power": 6995340
+        "clan": "Termica",
+        "leader": "ArkadioBTC",
+        "power": 6643648
       },
       {
         "rank": 41,
-        "clan": "七色组织",
-        "leader": "yellow马褂",
-        "power": 6969324
+        "clan": "One Fenix",
+        "leader": "LPKGEMÊAS",
+        "power": 6323374
       },
       {
         "rank": 42,
-        "clan": "ULAM",
-        "leader": "BlackRose13",
-        "power": 6861487
+        "clan": "RP7TZ3",
+        "leader": "BoostForFun",
+        "power": 6230705
       },
       {
         "rank": 43,
-        "clan": "TheRoyalty",
-        "leader": "Baraсus",
-        "power": 6807220
+        "clan": "Erva Mate",
+        "leader": "VnHaiQuayXe",
+        "power": 6032417
       },
       {
         "rank": 44,
-        "clan": "Ph Battalion",
-        "leader": "MASAMANGGTAO",
-        "power": 6719027
+        "clan": "HijosDePutin",
+        "leader": "ALESSA3182",
+        "power": 5961001
       },
       {
         "rank": 45,
-        "clan": "仙剑奇侠传",
-        "leader": "Mikah011",
-        "power": 6419941
+        "clan": "ÐreamS II",
+        "leader": "Ayaaapi",
+        "power": 5960380
       },
       {
         "rank": 46,
-        "clan": "ตามใจมืงสิッ",
-        "leader": "zNavi5",
-        "power": 6371689
+        "clan": "M3an Machine",
+        "leader": "XxAurelxX",
+        "power": 5954064
       },
       {
         "rank": 47,
-        "clan": "APEX GEN",
-        "leader": "xerab",
-        "power": 6272268
+        "clan": "M ﾑ D 亀",
+        "leader": "vanessssssa",
+        "power": 5922628
       },
       {
         "rank": 48,
-        "clan": "Now",
-        "leader": "MORENA03",
-        "power": 6201314
+        "clan": "NERON",
+        "leader": "iamrjflores",
+        "power": 5855205
       },
       {
         "rank": 49,
-        "clan": "ⒶⓁⓁⓈⓉⒶⓇⓈ",
-        "leader": "PöisônLàdy",
-        "power": 6156641
+        "clan": "ShenXuTian",
+        "leader": "xMendigo",
+        "power": 5834199
       },
       {
         "rank": 50,
-        "clan": "ImmortalVN",
-        "leader": "AnhCrystal",
-        "power": 6015711
+        "clan": "Seabra Money",
+        "leader": "ValkyrieFury",
+        "power": 5734412
       },
       {
         "rank": 51,
-        "clan": "Aroma PH",
-        "leader": "悪魔丶JiNu",
-        "power": 5966531
+        "clan": "Lค Яesacค 乡",
+        "leader": "乂 Suguru 乂",
+        "power": 5595000
       },
       {
         "rank": 52,
-        "clan": "Dømïnåtørs",
-        "leader": "FistBerry",
-        "power": 5749465
+        "clan": "lBlack List",
+        "leader": "Ace일",
+        "power": 5451169
       },
       {
         "rank": 53,
-        "clan": "China白虎堂",
-        "leader": "高岛卓美优",
-        "power": 5742890
+        "clan": "IUrsinhosI",
+        "leader": "Zz pinbi zZ",
+        "power": 5411862
       },
       {
         "rank": 54,
-        "clan": "C罗anless01",
-        "leader": "VũVănVở",
-        "power": 5704627
+        "clan": "BelkiN",
+        "leader": "DươngTemmo",
+        "power": 5401322
       },
       {
         "rank": 55,
-        "clan": "DemigGodsPh",
-        "leader": "'Jill",
-        "power": 5704278
+        "clan": "Simpsonitos",
+        "leader": "ChosenOne2",
+        "power": 5300881
       },
       {
         "rank": 56,
-        "clan": "火GENESIS",
-        "leader": "火DARK",
-        "power": 5674070
+        "clan": "Bella Trento",
+        "leader": "hfgfxvb",
+        "power": 4890029
       },
       {
         "rank": 57,
-        "clan": "Family M A N",
-        "leader": "SaKaMöTö",
-        "power": 5618668
+        "clan": "PONTO 0",
+        "leader": "Syndramorg",
+        "power": 4741825
       },
       {
         "rank": 58,
-        "clan": "DR4GONIANS",
-        "leader": "VuThien1229",
-        "power": 5313097
+        "clan": "TheHydra",
+        "leader": "Camper77",
+        "power": 4653258
       },
       {
         "rank": 59,
-        "clan": "PinkLadyBugs",
-        "leader": "藤jR80",
-        "power": 5258570
+        "clan": "DXDT",
+        "leader": "Ãster",
+        "power": 4525711
       },
       {
         "rank": 60,
-        "clan": "VN4Fun",
-        "leader": "Critterer",
-        "power": 5250792
+        "clan": "Anonnimos",
+        "leader": "Pally45",
+        "power": 4477908
       },
       {
         "rank": 61,
-        "clan": "DevilBats101",
-        "leader": "Mr Tj",
-        "power": 5190412
+        "clan": "云飞联盟2",
+        "leader": "KrazyExotic",
+        "power": 4364789
       },
       {
         "rank": 62,
-        "clan": "lhsxxas3312",
-        "leader": "S K Y 3 Z",
-        "power": 5117501
+        "clan": "PlayBBA",
+        "leader": "TrelleGames",
+        "power": 4246840
       },
       {
         "rank": 63,
-        "clan": "BóundByBlood",
-        "leader": "SsRankS",
-        "power": 5115210
+        "clan": "Wolvesblackツ",
+        "leader": "Tsunade5",
+        "power": 4070684
       },
       {
         "rank": 64,
-        "clan": "LastRequiem",
-        "leader": "LeightonD",
-        "power": 5013189
+        "clan": "lltbbwO3juMt",
+        "leader": "41SANA",
+        "power": 4050945
       },
       {
         "rank": 65,
-        "clan": "ĐH SP Hà Nội",
-        "leader": "Laros1",
-        "power": 4992505
+        "clan": "082QDCD019",
+        "leader": "DemolidorBRL",
+        "power": 3860146
       },
       {
         "rank": 66,
-        "clan": "Hyuga휴가",
-        "leader": "OoSaMaRa29",
-        "power": 4963236
+        "clan": "ANTlLLUMINAT",
+        "leader": "EL Capitan",
+        "power": 3784375
       },
       {
         "rank": 67,
-        "clan": "圣 SaintsPH",
-        "leader": "GILFighter",
-        "power": 4943226
+        "clan": "LittleCrypto",
+        "leader": "Chayniiz",
+        "power": 3703132
       },
       {
         "rank": 68,
-        "clan": "心悦俱乐部",
-        "leader": "天蝎ol",
-        "power": 4884584
+        "clan": "FEIRAdoROLO",
+        "leader": "EB MM",
+        "power": 3684768
       },
       {
         "rank": 69,
-        "clan": "ARCADIÜS",
-        "leader": "DragneII",
-        "power": 4775553
+        "clan": "VALHALLAミ",
+        "leader": "Nhataly爱",
+        "power": 3584497
       },
       {
         "rank": 70,
-        "clan": "반丶 Moon빛",
-        "leader": "Moon Artemis",
-        "power": 4723032
+        "clan": "KKKLL",
+        "leader": "Webzinh",
+        "power": 3522053
       },
       {
         "rank": 71,
-        "clan": "GremoryPH",
-        "leader": "noproblem002",
-        "power": 4601740
+        "clan": "GuildMaster",
+        "leader": "神ⒻⒶⓉ",
+        "power": 3411262
       },
       {
         "rank": 72,
-        "clan": "7758pppp",
-        "leader": "0G QPAL",
-        "power": 4502786
+        "clan": "GABALA 26",
+        "leader": "MATINHOMEU",
+        "power": 3384118
       },
       {
         "rank": 73,
-        "clan": "天下๑ Ⓐlmighty",
-        "leader": "mhyllezsss",
-        "power": 4370493
+        "clan": "龍 Đragon乙",
+        "leader": "龍 乙happa",
+        "power": 3282161
       },
       {
         "rank": 74,
-        "clan": "L E G E N D",
-        "leader": "arenaai",
-        "power": 4357565
+        "clan": "Deapnex BR",
+        "leader": "Hadenza",
+        "power": 3165725
       },
       {
         "rank": 75,
-        "clan": "名人堂丶ETERNAL",
-        "leader": "NUKEemALL",
-        "power": 4297452
+        "clan": "Temporarios",
+        "leader": "BloodyKotex",
+        "power": 3068098
       },
       {
         "rank": 76,
-        "clan": "Only TH GG",
-        "leader": "DitTeoDuBu",
-        "power": 4271353
+        "clan": "Feníx",
+        "leader": "治愈Panacéia女神",
+        "power": 2995335
       },
       {
         "rank": 77,
-        "clan": "DEICIDE",
-        "leader": "GiupAnhSuong",
-        "power": 4230489
+        "clan": "LoucoPorDs",
+        "leader": "Wowmorreu",
+        "power": 2988970
       },
       {
         "rank": 78,
-        "clan": "ⒺⓃⒹ ⓄⒻ ⒺⓇⒶ",
-        "leader": "ad0nís",
-        "power": 4074209
+        "clan": "DoFogoAoFogo",
+        "leader": "SLOTLEM",
+        "power": 2840726
       },
       {
         "rank": 79,
-        "clan": "DarkJackPh",
-        "leader": "DJJacker",
-        "power": 3906824
+        "clan": "Lords 2021",
+        "leader": "Tóksicooo",
+        "power": 2835888
       },
       {
         "rank": 80,
-        "clan": "UNBALANCE",
-        "leader": "X・Elexa・X",
-        "power": 3848070
+        "clan": "TASHINHA",
+        "leader": "Anithy Silva",
+        "power": 2788438
       },
       {
         "rank": 81,
-        "clan": "名人堂FinestII",
-        "leader": "Zaél",
-        "power": 3718402
+        "clan": "鳥Furious II",
+        "leader": "源 静香",
+        "power": 2783297
       },
       {
         "rank": 82,
-        "clan": "ZOLDYCK FAM'",
-        "leader": "Hayden22",
-        "power": 3717143
+        "clan": "THE G0DS",
+        "leader": "xzHaNie",
+        "power": 2769782
       },
       {
         "rank": 83,
-        "clan": "王mmortals",
-        "leader": "TjeuMuojMuoj",
-        "power": 3709398
+        "clan": "Lyon´s",
+        "leader": "Lyon 莱昂",
+        "power": 2757278
       },
       {
         "rank": 84,
-        "clan": "Baric0s",
-        "leader": "Sheila Buck",
-        "power": 3670237
+        "clan": "Lonely Day",
+        "leader": "Bellphegorr",
+        "power": 2756604
       },
       {
         "rank": 85,
-        "clan": "猪八戒集团2",
-        "leader": "WRtrush",
-        "power": 3656858
+        "clan": "Quinta B",
+        "leader": "Sadgiiiiiirl",
+        "power": 2742996
       },
       {
         "rank": 86,
-        "clan": "ไทยถีบ",
-        "leader": "sdfft7",
-        "power": 3640394
+        "clan": "ebkjgkn",
+        "leader": "MidasDeath",
+        "power": 2730611
       },
       {
         "rank": 87,
-        "clan": "lNOCTURNALl",
-        "leader": "tammy15",
-        "power": 3636317
+        "clan": "Resilientes復",
+        "leader": "Ograndebruxo",
+        "power": 2718816
       },
       {
         "rank": 88,
-        "clan": "VAMPIRES09",
-        "leader": "'LàVèéVîë",
-        "power": 3628392
+        "clan": "NIP KEYD",
+        "leader": "PR7GAMER",
+        "power": 2651671
       },
       {
         "rank": 89,
-        "clan": "God Realm",
-        "leader": "Saint G",
-        "power": 3609532
+        "clan": "ANASARO",
+        "leader": "Rahela123",
+        "power": 2588114
       },
       {
         "rank": 90,
-        "clan": "vchgh",
-        "leader": "Hankong",
-        "power": 3605483
+        "clan": "SA1 032 LH",
+        "leader": "nGlAIBAY",
+        "power": 2579535
       },
       {
         "rank": 91,
-        "clan": "阿多尼斯同志酒吧",
-        "leader": "全职法士",
-        "power": 3583538
+        "clan": "Saty ツ 愛",
+        "leader": "MrNERgro",
+        "power": 2554996
       },
       {
         "rank": 92,
-        "clan": "中泰联盟",
-        "leader": "",
-        "power": 3571760
+        "clan": "ⒷⒶⓃⓀⒶⒾ",
+        "leader": "deivin6924",
+        "power": 2546951
       },
       {
         "rank": 93,
-        "clan": "monney5555",
-        "leader": "Junee Rain",
-        "power": 3561146
+        "clan": "ⓄⓃⒺ ⓈⒽⓄⓉ",
+        "leader": "Flakke",
+        "power": 2498177
       },
       {
         "rank": 94,
-        "clan": "NIGHTOŴL",
-        "leader": "xIrish21",
-        "power": 3544716
+        "clan": "SalaCrypto 亗",
+        "leader": "SC yMarii",
+        "power": 2486236
       },
       {
         "rank": 95,
-        "clan": "PUYATSect",
-        "leader": "Raphaela001",
-        "power": 3529160
+        "clan": "乂Piratas乂",
+        "leader": "Kako Heal",
+        "power": 2467685
       },
       {
         "rank": 96,
-        "clan": "China战釜",
-        "leader": "Rayleigh198x",
-        "power": 3409559
+        "clan": "BabílôniaTM",
+        "leader": "marleyy",
+        "power": 2465940
       },
       {
         "rank": 97,
-        "clan": "名人堂 BAF",
-        "leader": "2145706244a",
-        "power": 3368763
+        "clan": "天天12",
+        "leader": "MGAnggel",
+        "power": 2452752
       },
       {
         "rank": 98,
-        "clan": "福尔摩源",
-        "leader": "林梦涵子",
-        "power": 3258813
+        "clan": "Vallhalaみ",
+        "leader": "Kanarii ろ",
+        "power": 2344045
       },
       {
         "rank": 99,
-        "clan": "kkkkkjjjl",
-        "leader": "Blunnder",
-        "power": 3245498
+        "clan": "GTA RP",
+        "leader": "J0NGGA",
+        "power": 2340027
       },
       {
         "rank": 100,
-        "clan": "神 TEMPEST PH",
-        "leader": "ﾒ M A G E ﾒ",
-        "power": 3236029
+        "clan": "Spirit Clan",
+        "leader": "umerd",
+        "power": 2333464
       }
     ]
   },
